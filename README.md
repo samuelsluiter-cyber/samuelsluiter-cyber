@@ -27,6 +27,7 @@ Building native macOS apps (Swift/SwiftUI), web tools, and open-source C++23 / S
 ### Technical Writing
 - [Live PS5 DualSense Audio-to-Haptics on macOS Without BlackHole (Swift 6 + CoreAudio Process Tap)](https://samuelsluiter-cyber.github.io/posts/dualsense-mac-coreaudio-haptics.html)
 - [Cross-Compiling 11 Skyrim SE/AE 1.7.104 SKSE Plugins on Apple Silicon (`clang-cl`, `xwin` & 1.7.99+ VTable Shifts)](https://samuelsluiter-cyber.github.io/posts/skyrim-1-7-104-skse-cross-compile-apple-silicon.html)
+- [Zero-Dependency Vector Sheet Music Engraving & YIN Pitch Detection in Pure SwiftUI (`PianoFlow`)](https://samuelsluiter-cyber.github.io/posts/pianoflow-swiftui-vector-sheet-music-yin-pitch.html)
 
 ---
 
